@@ -17,3 +17,25 @@ allOf:
         items:
           type: string
         description: Problems preventing update.
+      last_checked:
+        type: string
+        example: '2026-12-18T14:56:49'
+        description: Local time the bridge last checked for updates, without a UTC offset. Present only on the bridge's own entry.
+      number_of_updates_pending:
+        type: integer
+        example: 0
+        description: Number of software updates waiting to install. Present only on the bridge's own entry.
+      update_pending_progress:
+        type: number
+        example: 0.0
+        description: Progress of the pending updates. Present only on the bridge's own entry.
+      action_values:
+        type: array
+        items:
+          type: string
+          example: check_for_update
+        description: Update actions the bridge accepts. Present only on the bridge's own entry.
+      install_after_fetch:
+        type: string
+        example: disable
+        description: Whether fetched updates install automatically. Present only on the bridge's own entry.
