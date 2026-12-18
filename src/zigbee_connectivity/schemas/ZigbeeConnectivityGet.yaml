@@ -33,3 +33,6 @@ allOf:
       extended_pan_id:
         type: string
         description: Extended PAN ID of the zigbee network.
+      network_migration:
+        type: object
+        description: Zigbee network migration state of the device. Seen empty.
